@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir *)",
+      "Bash(findstr *)",
+      "Bash(echo *)",
+      "Bash(node *)",
+      "Bash(powershell *)",
+      "Bash(cd *)",
+      "Bash(git diff *)",
+      "Bash(git status *)",
+      "Bash(git log *)",
+      "Bash(git *)"
+    ]
+  },
+  "$version": 4
+}
